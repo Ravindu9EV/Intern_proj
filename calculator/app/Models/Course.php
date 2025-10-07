@@ -1,0 +1,31 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+class Course extends Model
+{
+    use HasFactory;
+
+    protected $table ='courses';
+
+    
+    protected $fillable =[
+        'course_name',
+        'institute',
+        'subject_1',
+        'subject_2',
+        'subject_3',
+        'subject_4'
+    ];
+
+    // protected $casts=[
+    //     'course_name',
+    //     'institute',
+    //     'subject_1',
+    //     'subject_2',
+    //     'subject_3',
+    //     'subject_4',
+    // ];
+}
